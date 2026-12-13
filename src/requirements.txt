@@ -1,6 +1,6 @@
 Django==5.2.17
 cryptography==50.0.1
-djangorestframework==3.18.1
+djangorestframework==3.18.2
 drf-spectacular==0.30.0
 psycopg[binary]==3.3.6
 gunicorn==26.2.0
